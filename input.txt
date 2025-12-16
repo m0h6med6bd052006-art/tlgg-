@@ -1,0 +1,5 @@
+3
+circle -12
+cube 23.6
+square 40
+
